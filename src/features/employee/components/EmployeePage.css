@@ -1,0 +1,14 @@
+/* This file is no longer needed - Tailwind CSS is used instead */
+
+.actions .toggle-btn:hover {
+  background: #43a047;
+}
+
+.actions .delete-btn {
+  background: #d32f2f;
+  color: white;
+}
+
+.actions .delete-btn:hover {
+  background: #c62828;
+}
